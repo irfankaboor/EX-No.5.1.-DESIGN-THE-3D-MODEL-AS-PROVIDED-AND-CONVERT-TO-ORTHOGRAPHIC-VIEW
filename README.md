@@ -207,6 +207,7 @@ side, Start Profile Plane
 <img width="311" height="432" alt="image" src="https://github.com/user-attachments/assets/045c2f86-e9b5-491c-9d50-033d784aa44d" />
 
 Step 9: Creating curved corners and edges
+
 • Select "MODIFY" and choose Fillet', set Distance = 2 mm, Tangency Weight
 = 1.00, Comer Type = Rolling Ball
 
