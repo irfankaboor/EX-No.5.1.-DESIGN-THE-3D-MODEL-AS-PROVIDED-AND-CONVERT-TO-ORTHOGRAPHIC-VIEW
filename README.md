@@ -13,6 +13,7 @@ To create orthographic view of given 3D model
 ## PROCEDURE:
 
 Step1: Sketching the base
+ 
  Select " TOP VIEW" and click "Create sketch ".
 <img width="338" height="213" alt="image" src="https://github.com/user-attachments/assets/643ea9da-7a8a-461b-8ae7-4e00e8452785" />
 
@@ -31,7 +32,9 @@ To extrude the base outline, select "Extrude" from "CREATE". Extrude the base to
 
 
 <img width="317" height="388" alt="image" src="https://github.com/user-attachments/assets/6a11e9ec-263c-450a-b661-9ac8ffc8462f" />
+
 Step 2: Sketching the base Rangel'
+
 • Click " CREATE " and select " Create Sketch " and select top plane of the
 extruded base.
 
@@ -64,7 +67,9 @@ Profile Plane.
 <img width="315" height="402" alt="image" src="https://github.com/user-attachments/assets/a23b2574-a94a-4fb9-a2b0-0a1341426d5e" />
 
 Step 3 :Sketch the flange2
+
 • Select "Create sketch" from 'CREATE' Choose the bottom view.
+
 • Draw the the center circle of diameter = 55 mm and extreme circles of radius
 = IO mm.Draw lines joining the the circles in such a way to sketch the outline
 of the flange and use 'Tangent' from 'CONSTRAINT'
@@ -89,8 +94,10 @@ One side, Start = Profile Plane.
 <img width="315" height="432" alt="image" src="https://github.com/user-attachments/assets/7d487eca-ab93-482e-8a61-21e600747e47" />
 
 Step 4: Sketching the central cylindrical structure
+
 • Select 'Create Sketch' from 'CREATE, choose top plane surface of the
 flangel to sketch
+
 • Select 'CREATE', choose Circle (Center Diameter Circle).Draw circles Of
 Diameter = 55 mm and R46, R40
 
@@ -106,7 +113,9 @@ To extrude the circles, select **"Extrude"** from **"CREATE"**. Extrude the circ
 <img width="312" height="391" alt="image" src="https://github.com/user-attachments/assets/e7ad3588-dd2b-46d5-a1a9-6ee4b328e4fd" />
 
 Step 5: Creating the slope of upper circular surface
+
 • Select 'MODIFY', choose 'Chamfer' and select the upper circular surface.
+
 • Select: Type Distance and Angle, Comer Type Chamfer, Angle 30 degree,
 Distance 3 mm
 
@@ -116,6 +125,8 @@ Distance 3 mm
 
 Step 6: Sketching the middle structure inside the cylindrical
 structure
+
+
 • Select 'CONSTRUCT' choose 'Offset Plane', set Distance = 30 mm,Extent =
 Distance
 
@@ -157,7 +168,9 @@ Profile Plane
 <img width="311" height="391" alt="image" src="https://github.com/user-attachments/assets/cf19a59d-5c7c-4f1e-882f-7b10207e10ab" />
 
 Step 7: Sketching the side slopes
+
 • Select "Create sketch" from "CREATE" , select top surface of base plane.
+
 • Select "Line" from "CREATE", draw the rectangular bottom base on both sides
 of height = 8 mm.
 
@@ -177,7 +190,9 @@ Chamfer.
 <img width="501" height="430" alt="image" src="https://github.com/user-attachments/assets/579fd4d5-1113-4edd-a2b6-a9ee57ceacc8" />
 
 Step 8: Sketching the bottom rectangular space
+
 • Select "Create sketch" from "CREATE" , select bottom surface of base plane.
+
 • Select "CREATE" choose "Rectangle (Center Rectangle)" of length = 110 mm,
 height = 55 mm.
 
